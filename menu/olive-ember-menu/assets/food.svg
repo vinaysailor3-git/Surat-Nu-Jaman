@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430"><defs><radialGradient id="bg"><stop stop-color="#e9e6d8"/><stop offset="1" stop-color="#d3d3bc"/></radialGradient><radialGradient id="plate"><stop stop-color="#faf8eb"/><stop offset=".8" stop-color="#f3efdc"/><stop offset=".9" stop-color="#d6d0b9"/><stop offset="1" stop-color="#ece8d7"/></radialGradient><radialGradient id="tom"><stop stop-color="#ef8c54"/><stop offset=".5" stop-color="#cd5236"/><stop offset="1" stop-color="#9b3927"/></radialGradient><filter id="shadow"><feDropShadow dx="0" dy="9" stdDeviation="12" flood-opacity=".19"/></filter><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".12"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter></defs><rect width="1000" height="430" fill="url(#bg)"/><path d="M0 0h220l-75 430H0" fill="#ddd8c3"/><path d="m38 0 12 430m28-430 12 430m28-430 12 430" stroke="#a3a68c" stroke-width="3" opacity=".35"/><g filter="url(#shadow)"><circle cx="700" cy="100" r="292" fill="url(#plate)"/><circle cx="700" cy="100" r="225" fill="#e3dfc9"/><g fill="#4f6a32"><ellipse cx="570" cy="130" rx="54" ry="90" transform="rotate(-45 570 130)"/><ellipse cx="790" cy="200" rx="55" ry="95" transform="rotate(35 790 200)"/><ellipse cx="780" cy="40" rx="60" ry="80"/><ellipse cx="620" cy="-20" rx="67" ry="89"/><ellipse cx="680" cy="240" rx="62" ry="48"/></g><g fill="url(#tom)" stroke="#f09e67" stroke-width="4"><circle cx="555" cy="50" r="53"/><circle cx="828" cy="123" r="54"/><circle cx="730" cy="254" r="46"/><circle cx="590" cy="221" r="39"/></g><g fill="#f1be71"><ellipse cx="543" cy="36" rx="5" ry="12"/><ellipse cx="576" cy="48" rx="5" ry="12" transform="rotate(40 576 48)"/><ellipse cx="815" cy="105" rx="5" ry="12"/><ellipse cx="845" cy="127" rx="5" ry="12"/><ellipse cx="726" cy="239" rx="4" ry="10"/></g><path d="M632 65q25-50 68-27 41-20 60 22 30 21 8 59 9 43-34 63-37 17-68-4-48-7-43-45-25-34 9-68" fill="#fffcef" stroke="#e2dcc5" stroke-width="4"/><path d="M657 78q40-20 74 12m-70 13q35-12 65 13m-57 17 43 4" stroke="#e9e3d3" stroke-width="6" fill="none"/><g fill="#63823e"><path d="M699 85q-80-51-87-4 44 35 87 4M700 86q25-75 58-40 0 39-58 40M700 86q46 11 34 46-39-3-34-46"/><path d="M545 186q-70-38-65 10 39 20 65-10M785 230q70-32 58 12-35 22-58-12"/></g><g fill="#504b31"><circle cx="679" cy="141" r="2"/><circle cx="652" cy="100" r="2"/><circle cx="732" cy="76" r="2"/><circle cx="748" cy="144" r="2"/><circle cx="631" cy="173" r="2"/><circle cx="689" cy="159" r="2"/></g></g><g stroke="#536a3e" stroke-width="5" fill="#647a4c"><path d="M300 440q-27-160-115-240" fill="none"/><ellipse cx="220" cy="250" rx="18" ry="46" transform="rotate(-52 220 250)"/><ellipse cx="256" cy="308" rx="16" ry="43" transform="rotate(18 256 308)"/><ellipse cx="244" cy="350" rx="18" ry="44" transform="rotate(-60 244 350)"/><ellipse cx="280" cy="387" rx="17" ry="45" transform="rotate(20 280 387)"/></g><rect width="1000" height="430" fill="transparent" filter="url(#grain)" opacity=".4"/><!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>
