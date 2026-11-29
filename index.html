@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surat Nu Jaman — Discover your next favourite bite</title>
+<meta name="description" content="Explore local restaurants, discover dishes and open their menus with Surat Nu Jaman.">
+<style>
+:root{color-scheme:dark;font-family:Arial,'Nirmala UI',sans-serif;background:#080d10;color:#eef8fa;--cyan:#22d3ee;--muted:#98adb5;--line:#25343c}*{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}button,input{font:inherit}header,main,footer{max-width:1120px;margin:auto;padding-left:24px;padding-right:24px}header{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px;border-bottom:1px solid var(--line);gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}.brand img{width:52px;height:52px;object-fit:contain}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:2px;margin-top:6px;font-weight:400}.location{color:#8ceafa;background:#102a32;border:1px solid #24505c;padding:9px 14px;border-radius:30px;font-size:12px}.hero{padding:68px 0 38px;max-width:760px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:3px;font-weight:700}h1{font-size:clamp(36px,6vw,66px);line-height:1.09;letter-spacing:-2px;margin:20px 0}h1 span{color:var(--cyan)}.intro{font-size:16px;line-height:1.8;color:var(--muted);max-width:560px}.search{display:flex;align-items:center;gap:14px;border:1px solid #38505b;background:#101c22;border-radius:14px;padding:16px 20px;margin-top:30px}.search:focus-within{outline:2px solid var(--cyan);outline-offset:3px}.search svg{color:var(--cyan);flex-shrink:0}.search input{width:100%;border:0;outline:0;background:transparent;color:#fff;font-size:16px;min-width:0}.search input::placeholder{color:#8da3ad}.search button{border:0;background:transparent;color:#9ac7d3;cursor:pointer;padding:4px}.list-heading{display:flex;justify-content:space-between;gap:16px;align-items:center;margin:20px 0}.list-heading h2{font-size:22px;margin:0}.list-heading p{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-bottom:60px}.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#10191e;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}.card:hover{border-color:#3f8696;transform:translateY(-3px)}.cover{height:170px;display:grid;place-items:center;background:radial-gradient(circle at 70% 20%,#235864,#11232b);font-size:56px;color:#71e7f7;font-weight:700}.cover img{width:100%;height:100%;object-fit:cover}.card-body{padding:22px;display:flex;flex-direction:column;flex:1}.card h3{font-size:21px;margin:0 0 8px;overflow-wrap:anywhere}.area{color:#85e3f0;font-size:12px;margin:0 0 12px}.description{color:var(--muted);font-size:13px;line-height:1.7;margin:0 0 16px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:20px}.tag{padding:5px 8px;background:#1b2b33;color:#b8ccd3;border-radius:5px;font-size:10px}.open-menu{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px;color:var(--cyan);font-size:13px;font-weight:700;margin-top:auto}.empty{grid-column:1/-1;text-align:center;padding:65px 20px;border:1px dashed #38505b;border-radius:16px;color:var(--muted);line-height:1.8}.empty strong{color:#e5f5fa;display:block;font-size:20px;margin-bottom:7px}.retry{margin-top:15px;background:var(--cyan);border:0;border-radius:6px;padding:10px 16px;cursor:pointer;color:#08242b}footer{border-top:1px solid var(--line);padding-top:24px;padding-bottom:28px;display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:12px}a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){header,main,footer{padding-left:18px;padding-right:18px}.brand{font-size:16px}.brand img{width:42px;height:42px}.location{padding:7px 10px}.hero{padding-top:42px}.grid{grid-template-columns:1fr}.search{padding:14px}.search input{font-size:14px}.list-heading h2{font-size:19px}footer{flex-direction:column}}@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./"><img id="brand-logo" src="logo.png" alt="Surat Nu Jaman logo"><div>Surat Nu Jaman<small>SURAT'S FOOD DIRECTORY</small></div></a><span class="location">Surat, Gujarat</span></header>
+<main>
+ <section class="hero"><div class="eyebrow">LOCAL FLAVOURS. ONE PLACE.</div><h1>Surat ni bhookh.<br><span>Surat nu jaman.</span></h1><p class="intro">From your favourite street-side snacks to your next new find. Discover a shop, explore the menu, and find your next bite.</p><div class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><label class="sr-only" for="search">Search restaurants, dishes or areas</label><input id="search" type="search" placeholder="Search shops, dishes or areas…" autocomplete="off"><button id="clear" aria-label="Clear search" hidden>✕</button></div></section>
+ <div class="list-heading"><h2>Explore local menus</h2><p id="count" role="status" aria-live="polite">Loading menus…</p></div>
+ <section id="shops" class="grid" aria-label="Restaurant listings"></section>
+</main>
+<footer><span>સુરતનું જમણ · Made for the love of food.</span><span>Discover. Explore. Enjoy.</span></footer>
+<script>
+const grid=document.getElementById('shops'),search=document.getElementById('search'),count=document.getElementById('count'),clear=document.getElementById('clear');
+let shops=[];
+document.getElementById('brand-logo').addEventListener('error',event=>event.target.hidden=true);
+const normalize=value=>String(value||'').normalize('NFKC').toLowerCase().trim();
+const text=(tag,value,className)=>{const el=document.createElement(tag);el.textContent=value;if(className)el.className=className;return el;};
+function localPath(value){if(typeof value!=='string'||!value.trim())return '';try{const url=new URL(value,location.href);return url.origin===location.origin&&['http:','https:'].includes(url.protocol)?url.href:'';}catch{return '';}}
+function render(){
+ const terms=normalize(search.value).split(/\s+/).filter(Boolean);
+ const matches=shops.filter(shop=>terms.every(term=>shop.searchText.includes(term)));
+ clear.hidden=!search.value;count.textContent=matches.length+' '+(matches.length===1?'shop':'shops');grid.replaceChildren();
+ if(!matches.length){const empty=text('div','','empty');empty.append(text('strong',shops.length?'No matching menus yet':'Something delicious is coming.'),text('span',shops.length?'Try another dish, shop name or area.':'Local restaurant menus will appear here soon.'));grid.append(empty);return;}
+ for(const shop of matches){
+  const card=document.createElement('a');card.className='card';card.href=shop.url;
+  const cover=text('div',shop.name.slice(0,1),'cover');cover.setAttribute('aria-hidden','true');
+  const imageUrl=localPath(shop.image);if(imageUrl){const image=document.createElement('img');image.src=imageUrl;image.alt='';image.loading='lazy';image.addEventListener('error',()=>cover.replaceChildren(document.createTextNode(shop.name.slice(0,1))));cover.replaceChildren(image);}
+  const body=text('div','','card-body');body.append(text('h3',shop.name));if(shop.name_gu)body.append(text('p',shop.name_gu,'area'));if(shop.area)body.append(text('p',shop.area,'area'));if(shop.description)body.append(text('p',shop.description,'description'));
+  const tags=text('div','','tags');for(const tag of shop.cuisine.slice(0,4))tags.append(text('span',tag,'tag'));body.append(tags);
+  const link=text('div','View menu','open-menu');link.append(text('span','↗'));body.append(link);card.append(cover,body);grid.append(card);
+ }
+}
+async function load(){
+ count.textContent='Loading menus…';grid.replaceChildren();
+ try{
+  const response=await fetch('./menu/shops.json',{cache:'no-cache'});if(!response.ok)throw new Error('Directory unavailable');
+  const data=await response.json();if(!Array.isArray(data))throw new Error('Invalid directory');
+  shops=data.filter(s=>s&&typeof s.name==='string'&&localPath(s.url)).map(s=>{
+   const cuisine=Array.isArray(s.cuisine)?s.cuisine.filter(x=>typeof x==='string'):[];
+   const keywords=Array.isArray(s.keywords)?s.keywords.filter(x=>typeof x==='string'):[];
+   return {...s,cuisine,url:localPath(s.url),searchText:normalize([s.name,s.name_gu,s.area,s.description,...cuisine,...keywords].filter(Boolean).join(' '))};
+  });render();
+ }catch{
+  count.textContent='';const box=text('div','','empty');box.append(text('strong','Menus are unavailable right now.'),text('span','Please try again in a moment.'));const retry=text('button','Try again','retry');retry.onclick=load;box.append(retry);grid.append(box);
+ }
+}
+search.addEventListener('input',render);clear.addEventListener('click',()=>{search.value='';render();search.focus();});load();
+</script>
+</body>
+</html>
