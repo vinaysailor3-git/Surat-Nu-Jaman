@@ -1,43 +1,33 @@
-# Surat Nu Jaman — standalone directory
+# Surat Nu Jaman
 
-This folder is independent of the CMS. Upload its contents to your website's public root.
+The homepage shows each shop's name and logo. Clicking a shop opens its menu in a new tab.
 
-```text
-index.html
-logo.png                 ← add your logo here
-menu/
-  shops.json             ← add one entry per restaurant
-  shivam/
-    index.html           ← copy the generated restaurant website here
-    assets/
-  sainath/
-    index.html
-    assets/
-```
+## GitHub Pages setup (once)
 
-Open through an HTTP server or web hosting. Double-clicking index.html with a file:// URL will not load JSON reliably. From the CMS server, this directory can be previewed at `/surat-nu-jaman/`.
+1. Push this repository, including `.github/workflows/pages.yml`, to `main`.
+2. In GitHub, open Settings → Pages → Build and deployment → Source and select **GitHub Actions**.
+3. Open Actions → Build and deploy shop directory. Run the workflow if the first push has already completed or failed before changing the setting.
 
 ## Add a shop
 
-Copy the restaurant's published folder into `menu/`. Edit `menu/shops.json` with an array like this (replace with real shop details):
+Add and push a folder with this structure:
 
-```json
-[
-  {
-    "name": "Shivam",
-    "name_gu": "શિવમ",
-    "area": "Adajan",
-    "description": "Pizza, sandwiches and snacks.",
-    "cuisine": ["Pizza", "Sandwich", "Jain options"],
-    "keywords": ["pizza", "પિઝા", "sandwich", "સેન્ડવિચ", "fries", "Jain"],
-    "image": "menu/shivam/assets/logo.png",
-    "url": "menu/shivam/"
-  }
-]
+```text
+menu/
+  my-new-shop/
+    index.html
+    assets/
+      logo.png
 ```
 
-Paths are relative to the homepage. The image is optional; a letter placeholder is shown if omitted or missing. Copy the exact exported image filename (for example logo.jpg instead of logo.png).
+Every push to `main` scans all immediate `menu/` folders containing `index.html`, generates the directory, and deploys GitHub Pages. Removing a folder removes its listing on the next deployment. You do not need to edit `shops.json` or the homepage manually.
 
-Search matches shop names, Gujarati names, areas, cuisines, descriptions and keywords. Add dish names, Gujarati names and common alternate spellings to keywords (e.g. waffle, waffles, woffal, વોફલ). It does not automatically scan restaurant HTML or menu JSON files. Update keywords when dishes change.
+The shop name comes from its restaurant-logo image alt text, then the HTML title (with a trailing “— Menu” removed), then the folder name. Put the shop's correct name in `<title>Shop Name — Menu</title>`.
 
-Static HTML cannot enumerate server folders automatically. A new shop folder appears in listings only after you add its entry to shops.json. Automatic discovery requires a build script or backend; this standalone version has neither and needs no CMS dependencies. The initial shops.json is empty to avoid broken demo listings.
+Logo files named `logo` with PNG, JPG, JPEG, WebP, SVG, GIF or ICO extensions are detected in `assets/`, `asset/`, or the shop folder. Without a logo, the homepage shows the first letter of the shop name. Search also includes the HTML description and English/Gujarati menu labels.
+
+## Local preview
+
+Run `python scripts/build_directory.py`, then open `_site/index.html` or serve `_site` with a local HTTP server. The build updates both `menu/shops.json` and the embedded fallback in the generated site. `_site` is ignored by Git; source files are left unchanged. Opening the root index directly uses its previously embedded directory.
+
+The homepage brand logo and favicon are stored at `asset/surat nu jaman logo.png`.

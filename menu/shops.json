@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "name": "Olive & Ember",
+    "description": "Seasonal ingredients. Honest flavours. A little something for every appetite.",
+    "cuisine": ["Risotto", "Pasta", "Desserts"],
+    "keywords": ["Burrata", "Heirloom Tomatoes", "Wood-fired Garlic Bread", "Crispy Artichokes", "Wild Mushroom Risotto", "Lemon & Herb Roast Chicken", "Handmade Pappardelle", "Classic Tiramisu", "Vanilla Bean Panna Cotta"],
+    "image": "menu/olive-ember-menu/assets/food.svg",
+    "url": "menu/olive-ember-menu/index.html"
+  },
+  {
+    "name": "SAINATH NASTA CENTRE",
+    "cuisine": [],
+    "keywords": ["Sainath", "Nasta", "Centre", "Burrata", "Heirloom Tomatoes", "Wood-fired Garlic Bread", "Crispy Artichokes", "Wild Mushroom Risotto", "Lemon & Herb Roast Chicken", "Handmade Pappardelle", "Classic Tiramisu", "Vanilla Bean Panna Cotta"],
+    "image": "menu/sainath-nasta-centre-menu/assets/logo.png",
+    "url": "menu/sainath-nasta-centre-menu/index.html"
+  },
+  {
+    "name": "xyz sthop",
+    "description": "Pizza, sandwiches, garlic bread and fries.",
+    "cuisine": ["Pizza", "Sandwich", "Snacks", "Jain options"],
+    "keywords": ["xyz shop", "Veg Cheese", "Italian Cheese", "Mushroom", "Paneer", "Margherita", "Sweet Corn", "Rimzim", "Open Cheese", "3 in One", "Club Sandwich", "Grill", "Cheese Garlic Bread", "French Fries", "Peri Peri", "પિઝા", "સેન્ડવિચ", "જૈન"],
+    "image": "menu/xyz-sthop-menu/assets/logo.png",
+    "url": "menu/xyz-sthop-menu/index.html"
+  }
+]
